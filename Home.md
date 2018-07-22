@@ -1,1 +1,1 @@
-Welcome to the images wiki!![](![](https://i.imgur.com/hvfyaIy.jpg))
+![image](https://i.imgur.com/hvfyaIy.jpg)
